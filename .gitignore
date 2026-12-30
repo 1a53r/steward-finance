@@ -1,0 +1,12 @@
+data/
+*.db
+*.db-*
+*.sqlite*
+*.csv
+!examples/synthetic-transactions.csv
+*.env
+.env*
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
