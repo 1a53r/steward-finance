@@ -35,7 +35,7 @@ Only synthetic values are committed. Exports stay on your machine; never commit 
 
 ## Faith and stewardship
 
-My faith in Yahuah and the teachings of Yahusha inform this project's purpose: keep an honest account of entrusted resources, plan diligently, exercise restraint, and use technology to serve people (Luke 16:10; Proverbs 21:5). Privacy and human decision authority are practical expressions of stewardship.
+My faith in the Father and the teachings of His Son inform this project's purpose: keep an honest account of entrusted resources, plan diligently, exercise restraint, and use technology to serve people (Luke 16:10; Proverbs 21:5). Privacy and human decision authority are practical expressions of stewardship.
 
 ## Other engineering work
 
