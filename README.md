@@ -1,5 +1,7 @@
 # Steward Finance
 
+**Author:** Louis Maldonado · [ORCID iD: 0009-0004-7708-6356](https://orcid.org/0009-0004-7708-6356)
+
 **Local-first personal budgeting and financial stewardship · Python · Streamlit · SQLite**
 
 A sanitized public edition of a private desktop budgeting application originally developed in October 2025. This AI-assisted release adapts the original application's account ledger, transaction import, cash-flow dashboard, recurring bill tracker and illustrative debt payoff planner. The private database, personal financial information, and account identifiers were not included.
